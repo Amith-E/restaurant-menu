@@ -1,0 +1,70 @@
+/* src/App.css */
+/* Reset and global styles */
+:root {
+  font-family: sans-serif;
+  --primary-color: #333;
+  --accent-color: #008000; /* Green for Vegetarian */
+  --light-bg: #f8f8f8;
+}
+
+body {
+  margin: 0;
+  background-color: var(--light-bg);
+  color: var(--primary-color);
+  
+  /* --- KEY CHANGE 1: Use Flexbox on the body to center content --- */
+  display: flex;
+  justify-content: center; /* Centers content horizontally */
+}
+
+.app-container {
+  /* --- KEY CHANGE 2: Define a maximum width for the centered block --- */
+  max-width: 900px;
+  width: 100%; /* Ensures it fills the defined width */
+  padding: 20px;
+  box-sizing: border-box; /* Includes padding in width calculation */
+}
+
+/* 1. Header Styling (Text remains centered due to previous styling) */
+.site-header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 20px 0;
+  border-bottom: 3px solid var(--primary-color);
+}
+
+/* ... (rest of the CSS remains the same) ... */
+
+/* Distinctive Vegetarian Badge Styling */
+.veg-badge {
+  background-color: var(--accent-color); 
+  color: white;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  font-weight: bold;
+  margin-left: 10px;
+  display: inline-block;
+  position: relative;
+  top: -2px; 
+}
+
+/* Info and Footer Styling */
+.info-section {
+  border-top: 2px dashed #ccc;
+  padding-top: 20px;
+  margin-top: 40px;
+}
+
+.site-footer {
+  text-align: center;
+  font-size: 0.85em;
+  padding: 20px 0;
+  margin-top: 50px;
+  border-top: 1px solid #ddd;
+  color: #777;
+}
+
+.site-footer p {
+  margin: 5px 0;
+}
